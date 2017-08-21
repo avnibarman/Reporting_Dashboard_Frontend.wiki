@@ -1,4 +1,4 @@
-[[images/1.jpg]]
-[[images/2.jpg]]
-[[images/3.jpg]]
+[[images/first.jpg]]
+[[images/second.jpg]]
+[[images/third.jpg]]
 
