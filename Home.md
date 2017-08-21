@@ -1,3 +1,4 @@
-Welcome to the Reporting_Dashboard_Frontend wiki!
-
+[[images/1]]
+[[images/2]]
+[[images/3]]
 
